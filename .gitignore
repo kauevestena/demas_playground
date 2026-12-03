@@ -37,6 +37,11 @@ Thumbs.db
 
 # Cloudflare & Scratch
 .wrangler/
+/cloudflare_worker/.dev.vars
+/cloudflare_worker/.dev.vars.*
+!/cloudflare_worker/.dev.vars.example
+/cloudflare_worker/.env.*
+!/cloudflare_worker/.env.example
 scratch/
 
 # Local cache & processing storage
